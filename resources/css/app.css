@@ -1,0 +1,90 @@
+@import 'admin-lte/dist/css/adminlte.css';
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+
+:root {
+    --sj-navy: #102943;
+    --sj-gold: #c69a50;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.app-sidebar {
+    background: var(--sj-navy);
+}
+
+.sidebar-brand {
+    border-bottom: 1px solid rgba(255, 255, 255, .12);
+}
+
+.brand-text {
+    font-weight: 700;
+    letter-spacing: .3px;
+}
+
+.brand-icon {
+    color: var(--sj-gold);
+    font-size: 1.6rem;
+    margin-right: .6rem;
+}
+
+.sidebar-menu .nav-link.active {
+    background-color: var(--sj-gold);
+    color: #102943;
+}
+
+.app-main {
+    background: #f3f6fa;
+}
+
+.welcome-card {
+    padding: 2rem;
+    border-radius: 16px;
+    background: linear-gradient(120deg, #102943, #214e76);
+    color: white;
+}
+
+.welcome-card p {
+    color: #d4e2ef;
+}
+
+.section-label {
+    color: #f1c77f;
+    font-size: .75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.metric-card {
+    height: 100%;
+    border: 0;
+    border-radius: 14px;
+    box-shadow: 0 5px 18px rgba(16, 41, 67, .06);
+}
+
+.metric-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: #eaf1f8;
+    color: #214e76;
+    font-size: 1.4rem;
+}
+
+.card {
+    border-radius: 14px;
+}
+
+.table th {
+    color: #64748b;
+    font-size: .8rem;
+}
+
+.app-footer {
+    font-size: .85rem;
+}
